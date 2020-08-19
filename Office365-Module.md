@@ -15,7 +15,7 @@ page and should assist with the registration process.
 
 1. As an administrative user, using your domain credentials log in 
    at Microsoft's [Admin Portal](https://admin.microsoft.com/AdminPortal/Home).
-2. Visit this URL to access [RegisteredApps](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
+2. Visit the [RegisteredApps](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) functionality
 3. Click **New registration**
 4. In the _Register an application_ form, apply the following configurations
     - _Name_ - Enter **Postage**
