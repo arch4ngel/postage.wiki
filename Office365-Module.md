@@ -44,7 +44,7 @@ Mail.Send.Shared
 
 14. Click **Add a permission** (yes, again)
 15. Select **Microsoft Graph** > **Application permissions**
-16. Enter "mail into the search filter, enable the following, and click
+16. Enter "mail" into the search filter, enable the following, and click
     **Add permissions**
 
 ```
