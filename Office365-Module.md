@@ -2,7 +2,7 @@ The `office365_api` module makes use of the `O365` package.
 
 # Azure App Registration
 
-**Note:** The author is not an expert on implementing Azure
+**WARNING:** The author is not an expert on implementing Azure
 "apps", or Azure anything for that matter. It behooves
 the reader to consider these configurations insecure. This is
 an exemplary "just f****ng" work configuration -- probably the
