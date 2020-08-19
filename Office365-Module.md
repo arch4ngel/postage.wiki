@@ -3,9 +3,10 @@ The `office365_api` module makes use of the `O365` package.
 # Azure App Registration
 
 **Note:** The author is not an expert on implementing Azure
-applications, or Azure anything for that matter. It behooves
+"apps", or Azure anything for that matter. It behooves
 the reader to consider these configurations insecure. This is
-an of a "long enough to make it work" configuration.
+an exemplary "just f****ng" work configuration -- probably the
+most common type observed with Azure.
 
 An Azure App has to be registered for the sending domain in
 order for Postage to send emails on its behalf. This guidance
@@ -18,7 +19,8 @@ at Microsoft's [Admin Portal](https://admin.microsoft.com/AdminPortal/Home).
 3. Click **New registration**
 4. In the _Register an application_ form, apply the following configurations
     - _Name_ - Enter **Postage**
-    - _Supported account types_ - Select **Accounts in any organizational directory(Any Azure AD directory - Multitenant)**
+    - _Supported account types_ - Select **Accounts in any organizational
+      directory (Any Azure AD directory - Multitenant)**
     - _Redirect URI (optional)_ - Select **Web** from the drop down and enter this URI: `https://login.microsoftonline.com/common/oauth2/nativeclient`
 5. Submit the form and take note of the **Application (client) ID** value
    for future reference
@@ -29,11 +31,34 @@ at Microsoft's [Admin Portal](https://admin.microsoft.com/AdminPortal/Home).
 9. Copy the value of the new secret. **Note:** This step is critical
    as the value will not be visually displayed a second time and is
    required for authentication.
-10. Click **API Permissions** in the left-hand menu.
+10. Click **API Permissions** in the left-hand menu
+11. Click **Add a permission**
+12. Select **Microsoft Graph** > **Delegated Permission**
+13. Enter "mail" into the search filter, enable the following, and click
+    **Add permissions*:
 
+```
+Mail.Send
+Mail.Send.Shared
+```
 
+14. Click **Add a permission** (yes, again)
+15. Select **Microsoft Graph** > **Application permissions**
+16. Enter "mail into the search filter, enable the following, and click
+    **Add permissions**
 
+```
+Mail.Send
+```
 
+16. Back at the **API permissions** page, click the check beside
+    **Grant admin consent for \<project name\>** and select "yes"
+
+Assuming the following components have been recorded for authentication,
+Postage should now be able to send mail on your behalf:
+
+- **Application (client) ID** (See steps 1-5)
+- **Client secret value** (See steps 6-9)
 
 # Authentication
 
