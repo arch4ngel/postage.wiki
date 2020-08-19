@@ -1,12 +1,10 @@
-# Input Expectations
-
-## Credentials
+# Credentials
 
 Credentials are handled individually by modules. For instance, the `office365_api`
 module expects values for the `--client-id` and `--client-secret` flags to support
 authentication. Use the `--help` flag for each module to identify required arguments.
 
-## Email Addresses, Subject, Body, etc.
+# Email Addresses, Subject, Body, etc.
 
 The postage interface expects that a single CSV file containing all messages to
 be provided, one for each row. The header file will be used to map back to the
