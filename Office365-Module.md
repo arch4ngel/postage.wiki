@@ -1,5 +1,15 @@
 The `office365_api` module makes use of the `O365` package.
 
+# Required Things
+
+You'll need the following in order to use this module:
+
+- A Microsoft Office 365 Business Standard/Premium account
+  - Set-up guidance can be found [here](https://docs.microsoft.com/en-us/microsoft-365/business/set-up?view=o365-worldwide)
+- Administrative access to that account
+- User and Exchange accounts configured
+  - Information on that process can be found [here](https://computers.tutsplus.com/tutorials/setup-your-company-email-with-office-365-hosted-exchange--cms-20770)
+
 # Azure App Registration
 
 **WARNING:** The author is not an expert on implementing Azure
